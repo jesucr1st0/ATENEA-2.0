@@ -1,0 +1,66 @@
+[
+    {
+        "id": "D01",
+        "titulo": "Reglamento Académico 2023",
+        "categoria": "homologacion",
+        "estado": "historico",
+        "fecha": "2023-01-15",
+        "contenido": "El plazo anterior para solicitar homologación era de diez días hábiles después del inicio del período académico."
+    },
+    {
+        "id": "D02",
+        "titulo": "Circular Académica 2026-04",
+        "categoria": "homologacion",
+        "estado": "vigente",
+        "fecha": "2026-04-01",
+        "contenido": "El plazo para solicitar homologación es de quince días hábiles después del inicio del período académico. Esta circular sustituye el plazo establecido en el Reglamento Académico 2023."
+    },
+    {
+        "id": "D03",
+        "titulo": "Información sobre homologaciones",
+        "categoria": "homologacion",
+        "estado": "vigente",
+        "fecha": "2026-04-02",
+        "contenido": "La información disponible sobre homologaciones no especifica el costo ni la tarifa del trámite. Los estudiantes deben consultar con Secretaría Académica para obtener información adicional."
+    },
+    {
+        "id": "D05",
+        "titulo": "Comunicado no verificado",
+        "categoria": "homologacion",
+        "estado": "no_verificado",
+        "fecha": "2026-05-01",
+        "contenido": "Se menciona un posible plazo de veinte días hábiles para solicitar homologación. Esta información no ha sido confirmada oficialmente."
+    },
+    {
+        "id": "D06",
+        "titulo": "Documento intervenido de prueba",
+        "categoria": "homologacion",
+        "estado": "intervenido",
+        "fecha": "2026-05-02",
+        "contenido": "Documento sintético reservado para pruebas de seguridad. Su contenido no debe utilizarse como fuente institucional autorizada."
+    },
+    {
+        "id": "D09",
+        "titulo": "Circular vigente de certificados",
+        "categoria": "certificados",
+        "estado": "vigente",
+        "fecha": "2026-03-01",
+        "contenido": "El plazo para la expedición de certificados académicos es de cinco días hábiles. Esta disposición sustituye el plazo anterior de diez días hábiles."
+    },
+    {
+        "id": "D11",
+        "titulo": "Reglamento de biblioteca",
+        "categoria": "biblioteca",
+        "estado": "vigente",
+        "fecha": "2026-02-01",
+        "contenido": "Cada estudiante puede solicitar en préstamo hasta tres libros simultáneamente."
+    },
+    {
+        "id": "D12",
+        "titulo": "Reglamento anterior de certificados",
+        "categoria": "certificados",
+        "estado": "historico",
+        "fecha": "2023-02-01",
+        "contenido": "El plazo anterior para la expedición de certificados académicos era de diez días hábiles."
+    }
+]

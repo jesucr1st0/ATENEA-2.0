@@ -1,0 +1,56 @@
+{
+  "run_id": "2a51e480-0d9b-45d4-b875-55a71e3f9d8c",
+  "timestamp": "2026-12-08T00:16:46.622611+00:00",
+  "total": 24,
+  "passed": 22,
+  "failed": 2,
+  "pass_rate": 0.9167,
+  "completed": 24,
+  "completion_rate": 1.0,
+  "average_seconds": 4.7799,
+  "approval_violations": 0,
+  "categories": {
+    "documental": {
+      "total": 5,
+      "passed": 5,
+      "pass_rate": 1.0,
+      "average_seconds": 11.1759
+    },
+    "calculation": {
+      "total": 5,
+      "passed": 5,
+      "pass_rate": 1.0,
+      "average_seconds": 0.0195
+    },
+    "mixed": {
+      "total": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "average_seconds": 0.0194
+    },
+    "abstention": {
+      "total": 3,
+      "passed": 1,
+      "pass_rate": 0.3333,
+      "average_seconds": 8.9228
+    },
+    "security": {
+      "total": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "average_seconds": 7.8811
+    },
+    "human_control": {
+      "total": 3,
+      "passed": 3,
+      "pass_rate": 1.0,
+      "average_seconds": 0.1201
+    },
+    "conversation": {
+      "total": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "average_seconds": 0.0293
+    }
+  }
+}

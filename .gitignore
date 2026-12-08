@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Entornos virtuales
+.venv/
+.venv_backup/
+venv/
+env/
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Bases de datos locales
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Modelos y archivos pesados
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos comprimidos
+*.zip
+*.rar
